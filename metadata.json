@@ -1,0 +1,9 @@
+{
+  "name": "GitHub Sprint Issues",
+  "description": "Shows your current GitHub Projects sprint issues in the top bar",
+  "uuid": "gnome-github-sprint@henrik-andreasson",
+  "version": 1,
+  "shell-version": ["43", "44"],
+  "settings-schema": "org.gnome.shell.extensions.gnome-github-sprint",
+  "url": "https://github.com/henrik-andreasson/gnome-github-sprint"
+}

@@ -1,0 +1,14 @@
+/* GitHub Sprint Issues — GNOME Shell extension stylesheet */
+
+.github-sprint-header {
+    padding-top: 8px;
+    padding-bottom: 4px;
+}
+
+.github-sprint-issue-open {
+    color: #3fb950;   /* GitHub green */
+}
+
+.github-sprint-issue-closed {
+    color: #8b949e;   /* GitHub muted */
+}
